@@ -1,0 +1,133 @@
+/* Основные цвета */
+body {
+    padding-top: 80px;
+    padding-bottom: 20px;
+    background-color: #f8f1f8; /* Нежный пастельно-розовый фон */
+    color: #333333;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: url('bg.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+/* Контент */
+.body-content {
+    padding-left: 15px;
+    padding-right: 15px;
+    background-color: rgba(255, 255, 255, 0.8); /* Полупрозрачный белый для читаемости */
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Navbar (шапка) */
+.navbar {
+    background-color: #e0bbe4; /* Пастельная лаванда */
+    border-bottom: 1px solid #d4a5a5;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand img {
+    height: 50px; /* Размер логотипа */
+    transition: transform 0.3s;
+}
+
+    .navbar-brand img:hover {
+        transform: scale(1.1);
+    }
+
+.navbar-nav > li > a {
+    color: #ffffff !important;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+    .navbar-nav > li > a:hover {
+        background-color: #b8e0d2; /* Мятный ховер */
+        border-radius: 5px;
+    }
+
+/* Заголовки */
+h1, h2, h3, h4, h5 {
+    color: #a8dadc; /* Мятный акцент */
+    font-weight: bold;
+}
+
+/* Кнопки */
+.btn-default {
+    background-color: #d4a5a5; /* Нежный розовый */
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 20px;
+    transition: background-color 0.3s;
+}
+
+    .btn-default:hover {
+        background-color: #b8e0d2; /* Мятный при наведении */
+    }
+
+/* Формы */
+input, select, textarea {
+    max-width: 100%;
+    border-radius: 10px;
+    border: 1px solid #e0bbe4;
+    padding: 10px;
+}
+
+form {
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Посты блога (статьи как карточки продуктов) */
+.blog-post {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+    .blog-post:hover {
+        transform: translateY(-5px);
+    }
+
+    .blog-post img {
+        max-width: 100%;
+        border-radius: 15px;
+        margin-bottom: 15px;
+    }
+
+/* Комментарии */
+.comment {
+    background-color: #f0f8f0;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-left: 5px solid #a8dadc;
+    border-radius: 10px;
+}
+
+/* Изображения */
+img {
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Видео */
+video {
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    max-width: 100%;
+}
+
+/* Валидация (оставил твои, но улучшил цвет) */
+.field-validation-error {
+    color: #d4a5a5;
+}
+
+input.input-validation-error {
+    border: 1px solid #d4a5a5;
+}

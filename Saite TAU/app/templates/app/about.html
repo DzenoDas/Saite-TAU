@@ -1,0 +1,149 @@
+﻿{% extends "app/layout.html" %}
+{% load static %}
+
+{% block content %}
+
+<div class="about-page">
+    <!-- Герой-секция -->
+    <div class="jumbotron about-hero">
+        <div class="container">
+            <h1 class="display-3">Мыльные чудеса</h1>
+            <p class="lead">Создаём натуральную красоту с 2010 года</p>
+            <div class="hero-divider"></div>
+            <p class="hero-subtitle">Ручная работа. Натуральные ингредиенты. Искренняя забота о вашей коже.</p>
+        </div>
+    </div>
+
+    <!-- Основное содержание -->
+    <div class="container">
+        <!-- Наша история -->
+        <div class="row about-section">
+            <div class="col-md-6">
+                <h2 class="section-title">Наша история</h2>
+                <p class="lead">Всё началось с маленькой мастерской на кухне и большой любви к натуральной косметике.</p>
+                <p>Основательница нашего бренда, Анна Петрова, будучи химиком по образованию и творческой личностью по натуре, долгое время искала идеальное мыло для чувствительной кожи своей дочери. Разочаровавшись в магазинных средствах, полных химии, она решила создать своё.</p>
+                <p>Первые эксперименты быстро переросли в страсть, а затем — в дело жизни. Сегодня "Мыльные чудеса" — это команда из 15 мастеров, две собственные мастерские и тысячи довольных клиентов по всей России.</p>
+            </div>
+            <div class="col-md-6">
+                <div class="about-image">
+                    {% if workshop_image %}
+                    <img src="{{ workshop_image.url }}" alt="Наша первая мастерская" class="img-responsive rounded">
+                    {% else %}
+                    <!-- Замените на реальную картинку -->
+                    <img src="{% static 'app/content/images/workshop.jpg' %}" alt="Наша первая мастерская" class="img-responsive rounded">
+                    {% endif %}
+                    <p class="image-caption text-center">Наша первая мастерская, 2010 год</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Наши ценности -->
+        <div class="row about-section values-section">
+            <div class="col-md-12 text-center">
+                <h2 class="section-title">Наши ценности</h2>
+           
+               
+            </div>
+
+            <div class="col-md-4 value-card">
+                <div class="value-icon">
+                    <img src="{% static 'app/content/icons/natural.jpg' %}" alt="Натуральность" class="value-icon-img">
+                </div>
+                <h3>100% натуральность</h3>
+                <p>Мы используем только природные ингредиенты: растительные масла (оливковое, кокосовое, миндальное), эфирные масла, травы, цветы и натуральные глины. Никаких сульфатов, парабенов и искусственных красителей.</p>
+            </div>
+
+            <div class="col-md-4 value-card">
+                <div class="value-icon">
+                    <img src="{% static 'app/content/icons/handmade.jpg' %}" alt="Ручная работа" class="value-icon-img">
+                </div>
+                <h3>Ручная работа</h3>
+                <p>Каждое мыло создаётся вручную с любовью и вниманием к деталям. Мы не используем промышленное оборудование — только руки мастеров и традиционные технологии холодного и горячего способа.</p>
+            </div>
+
+            <div class="col-md-4 value-card">
+                <div class="value-icon">
+                    <img src="{% static 'app/content/icons/eco.png' %}" alt="Экологичность" class="value-icon-img">
+                </div>
+                <h3>Экологичность</h3>
+                <p>Мы заботимся не только о вашей коже, но и о планете. Наша упаковка биоразлагаема, а ингредиенты закупаем у проверенных локальных поставщиков. С 2020 года мы переработали более 500 кг отходов производства.</p>
+            </div>
+        </div>
+
+        <!-- Наш процесс -->
+        <div class="row about-section process-section">
+            <div class="col-md-12">
+                <h2 class="section-title text-center">Как мы создаём мыло</h2>
+            </div>
+
+            <div class="process-steps">
+                <div class="col-md-3 step">
+                    <div class="step-image">
+                        <!-- Картинка для шага 1 -->
+                        {% if step1_image %}
+                        <img src="{{ step1_image.url }}" alt="Подбор рецептуры" class="step-img">
+                        {% else %}
+                        <img src="{% static 'app/content/images/step1.jpg' %}" alt="Подбор рецептуры" class="step-img">
+                        {% endif %}
+                    </div>
+                    <h4>Подбор рецептуры</h4>
+                    <p>Создаём уникальную формулу под конкретный тип кожи и желаемый эффект</p>
+                </div>
+
+                <div class="col-md-3 step">
+                    <div class="step-image">
+                        <!-- Картинка для шага 2 -->
+                        {% if step2_image %}
+                        <img src="{{ step2_image.url }}" alt="Подготовка ингредиентов" class="step-img">
+                        {% else %}
+                        <img src="{% static 'app/content/images/step2.jpg' %}" alt="Подготовка ингредиентов" class="step-img">
+                        {% endif %}
+                    </div>
+                    <h4>Подготовка ингредиентов</h4>
+                    <p>Взвешиваем и подготавливаем все компоненты с ювелирной точностью</p>
+                </div>
+
+                <div class="col-md-3 step">
+                    <div class="step-image">
+                        <!-- Картинка для шага 3 -->
+                        {% if step3_image %}
+                        <img src="{{ step3_image.url }}" alt="Процесс мыловарения" class="step-img">
+                        {% else %}
+                        <img src="{% static 'app/content/images/step3.jpg' %}" alt="Процесс мыловарения" class="step-img">
+                        {% endif %}
+                    </div>
+                    <h4>Процесс мыловарения</h4>
+                    <p>Смешиваем компоненты при определённой температуре и заливаем в формы</p>
+                </div>
+
+                <div class="col-md-3 step">
+                    <div class="step-image">
+                        <!-- Картинка для шага 4 -->
+                        {% if step4_image %}
+                        <img src="{{ step4_image.url }}" alt="Созревание мыла" class="step-img">
+                        {% else %}
+                        <img src="{% static 'app/content/images/step4.jpg' %}" alt="Созревание мыла" class="step-img">
+                        {% endif %}
+                    </div>
+                    <h4>Созревание</h4>
+                    <p>Мыло "отдыхает" 4-6 недель для полного вызревания и безопасного pH</p>
+                </div>
+            </div>
+        </div>
+
+       
+
+        <!-- Контакты и призыв к действию -->
+        <div class="row about-cta">
+            <div class="col-md-8">
+                <h3>Хотите узнать больше?</h3>
+                <p>Посетите наши мастер-классы, закажите индивидуальную партию мыла для вашего мероприятия или просто приходите в гости в нашу мастерскую!</p>
+            </div>
+            <div class="col-md-4 text-right">
+                <a href="{% url 'contact' %}" class="btn btn-primary btn-lg">Связаться с нами</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

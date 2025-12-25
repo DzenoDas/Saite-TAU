@@ -1,0 +1,41 @@
+﻿{% extends "app/layout.html" %}
+{% load static %}
+
+{% block content %}
+
+<div class="video-gallery">
+    <h2 class="page-title">Видео о мыльных иделиях</h2>
+    <p class="page-subtitle">Посмотрите на наши работы и оцените их качетсва</p>
+
+    <div class="row">
+        <div class="col-md-6">
+            <div class="video-card">
+                <h4><i class="fas fa-compass"></i> Работа 1</h4>
+                <div class="video-wrapper">
+                    <video controls poster="{% static 'app/media/poster1.jpg' %}">
+                        <source src="{% static 'app/media/video1.mp4' %}" type="video/mp4">
+                        Ваш браузер не поддерживает видео тег.
+                    </video>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="video-card">
+                <h4><i class="fas fa-ship"></i> Работа 2</h4>
+                <div class="video-wrapper">
+                    <video controls poster="{% static 'app/media/poster2.jpg' %}">
+                        <source src="{% static 'app/media/video2.mp4' %}" type="video/mp4">
+                        Ваш браузер не поддерживает видео тег.
+                    </video>
+                </div>
+               
+            </div>
+        </div>
+    </div>
+
+  
+</div>
+
+{% endblock %}

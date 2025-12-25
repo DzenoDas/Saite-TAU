@@ -1,0 +1,8 @@
+﻿{% extends "app/layout.html" %}
+
+{% block content %}
+<h2>Спасибо за заказ!</h2>
+<p>Ваш заказ №{{ order.id }} успешно оформлен на сумму {{ order.total_price }} руб.</p>
+<p>Мы свяжемся с вами в ближайшее время.</p>
+<a href="{% url 'catalog' %}" class="btn btn-default">Вернуться в каталог</a>
+{% endblock %}
